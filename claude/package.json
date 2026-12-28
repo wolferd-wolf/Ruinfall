@@ -1,0 +1,19 @@
+{
+ "name": "game",
+ "version": "1.0.0",
+ "description": "",
+ "main": "index.js",
+ "scripts": {
+  "test": "node --test",
+  "build": "node build.js"
+ },
+ "keywords": [],
+ "author": "",
+ "license": "ISC",
+ "dependencies": {
+  "esbuild": "^0.28.2",
+  "playwright": "^1.66.1",
+  "three": "^0.188.0"
+ },
+ "type": "module"
+}

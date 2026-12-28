@@ -1,0 +1,32 @@
+<title>Ruinfall</title>
+<meta name="claude:search" content="Playable first-person voxel survival game, an early build, with 10 cm blocks, a breakable ruined building and touch controls. The world is endless. Shows frame rate and memory for testing on a phone.">
+<style>
+/* layout: full-screen 3D view, stats top left, stick left thumb, actions right thumb. single dusk look */
+:root { color-scheme: dark; --ink:#e8e4da; --panel:rgba(22,21,19,.62); --rust:#b8603f; --line:rgba(232,228,218,.35); }
+html,body { height:100%; margin:0; overflow:hidden; background:#8e918c; color:var(--ink); font:600 13px ui-monospace,Menlo,monospace; }
+* { box-sizing:border-box; user-select:none; -webkit-user-select:none; -webkit-tap-highlight-color:transparent; }
+#view { position:fixed; inset:0; width:100%; height:100%; touch-action:none; display:block; }
+#hud { position:fixed; left:10px; top:calc(10px + env(safe-area-inset-top,0px)); padding:8px 10px; background:var(--panel); border-radius:4px; white-space:pre; pointer-events:none; line-height:1.5; font-variant-numeric:tabular-nums; }
+button { position:fixed; touch-action:none; font:inherit; color:var(--ink); background:var(--panel); border:2px solid var(--line); border-radius:50%; }
+button:active { background:var(--rust); }
+#break { right:22px; bottom:calc(34px + env(safe-area-inset-bottom,0px)); width:86px; height:86px; }
+#jump { right:124px; bottom:calc(22px + env(safe-area-inset-bottom,0px)); width:68px; height:68px; }
+#new-world { right:10px; top:calc(54px + env(safe-area-inset-top,0px)); border-radius:4px; padding:8px 10px; }
+#voxel-size { right:10px; top:calc(98px + env(safe-area-inset-top,0px)); border-radius:4px; padding:8px 10px; }
+#view-distance { right:10px; top:calc(10px + env(safe-area-inset-top,0px)); border-radius:4px; padding:8px 10px; }
+#stick { display:none; position:fixed; width:100px; height:100px; margin:-50px; border:2px solid var(--line); border-radius:50%; pointer-events:none; }
+#knob { position:absolute; left:28px; top:28px; width:40px; height:40px; border-radius:50%; background:var(--line); }
+#cross { position:fixed; left:50%; top:50%; width:6px; height:6px; margin:-3px; border-radius:50%; background:var(--ink); box-shadow:0 0 0 1px #000; pointer-events:none; }
+#load { position:fixed; left:50%; top:62%; transform:translateX(-50%); padding:10px 14px; background:var(--panel); border-radius:4px; text-align:center; width:max-content; max-width:88%; pointer-events:none; }
+[hidden] { display:none !important; }
+</style>
+<canvas id="view" aria-label="Game view"></canvas>
+<div id="hud">starting</div>
+<div id="cross"></div>
+<div id="stick"><div id="knob"></div></div>
+<button id="view-distance">View 400 m</button>
+<button id="new-world">New world</button>
+<button id="voxel-size">Voxel 10 cm</button>
+<button id="jump">Jump</button>
+<button id="break">Break</button>
+<div id="load">Building the ground around you</div>
