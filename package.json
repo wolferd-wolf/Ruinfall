@@ -5,7 +5,9 @@
  "type": "module",
  "scripts": {
   "test": "node --test",
-  "build": "node build.js"
+  "build": "node build.js",
+  "atlas": "node scripts/atlas.js && python3 scripts/render_atlas.py",
+  "views": "python3 scripts/render_views.py"
  },
  "dependencies": {
   "esbuild": "*",

@@ -1,0 +1,759 @@
+{
+  "seed": 42,
+  "mapSizeM": 1984,
+  "stepM": 6.2,
+  "sampleMs": 443.7,
+  "ruinPos": {
+    "x": 1280,
+    "z": 1235,
+    "pxX": 160,
+    "pxZ": 160,
+    "spawnBiome": "Overgrown Meadow"
+  },
+  "seaLevelVox": 76,
+  "elevation": {
+    "minVox": 25,
+    "maxVox": 458,
+    "meanVox": 137.9,
+    "minM": -5.1,
+    "maxM": 38.2
+  },
+  "slope": {
+    "p50": 0.125,
+    "p90": 0.436,
+    "p99": 0.904
+  },
+  "waterPct": 22.76,
+  "riverPct": 3.11,
+  "roadPct": 0.37,
+  "biomesPresent": 12,
+  "totalBiomes": 12,
+  "uniqueTransitions": 49,
+  "transitionDensity": 18.14,
+  "ruinBrickEstimate8x": 13528,
+  "sliceZ": -7197,
+  "sliceRow": 24,
+  "rules": {
+    "waterDepthMax": 2,
+    "riverMin": 0.68,
+    "riverElevMax": 241,
+    "snowMinElev": 190,
+    "snowTempMax": 0.16,
+    "snowAltMin": 300,
+    "snowAltTempMax": 0.28,
+    "alpineMinElev": 150,
+    "alpineTempMax": 0.26,
+    "alpineAltMin": 245,
+    "alpineAltMoistMax": 0.52,
+    "marshElevMax": 92,
+    "marshMoistMin": 0.62,
+    "marshErosionMax": 0.52,
+    "beachElevMax": 85,
+    "beachContMax": 0.05,
+    "beachErosionMax": 0.58,
+    "coolTempMax": 0.42,
+    "taigaMoistMin": 0.48,
+    "taigaElevMax": 245,
+    "moorMoistMin": 0.34,
+    "dryMoistMax": 0.46,
+    "warmTempMin": 0.46,
+    "badlandsErosionMin": 0.46,
+    "veryDryMoistMax": 0.38,
+    "forestMoistMin": 0.57,
+    "uplandMoorTempMax": 0.48,
+    "uplandMoorElevMin": 155
+  },
+  "coverage": [
+    {
+      "id": 0,
+      "key": "deep_water",
+      "name": "Submerged Basin",
+      "mapColor": [
+        46,
+        76,
+        94
+      ],
+      "pct": 16,
+      "count": 16386,
+      "rule": "h < 74 (outside rivers)",
+      "surface": "silt, wet_sand"
+    },
+    {
+      "id": 1,
+      "key": "coastal_beach",
+      "name": "Coastal Beach",
+      "mapColor": [
+        182,
+        166,
+        126
+      ],
+      "pct": 7.54,
+      "count": 7722,
+      "rule": "h <= 85, cont < 0.05, er < 0.58",
+      "surface": "wet_sand, sand, gravel"
+    },
+    {
+      "id": 2,
+      "key": "marsh_wetland",
+      "name": "Saltmarsh Wetland",
+      "mapColor": [
+        78,
+        96,
+        68
+      ],
+      "pct": 2.52,
+      "count": 2585,
+      "rule": "h <= 92, M >= 0.62, er < 0.52",
+      "surface": "mud, reed_grass, moss"
+    },
+    {
+      "id": 3,
+      "key": "river_channel",
+      "name": "River & Riparian Bank",
+      "mapColor": [
+        60,
+        118,
+        146
+      ],
+      "pct": 3.11,
+      "count": 3187,
+      "rule": "river > 0.68 & h <= 241",
+      "surface": "silt, mud, moss, reed_grass"
+    },
+    {
+      "id": 4,
+      "key": "meadow_plains",
+      "name": "Overgrown Meadow",
+      "mapColor": [
+        120,
+        130,
+        82
+      ],
+      "pct": 12.81,
+      "count": 13120,
+      "rule": "default temperate (T >= 0.42, M < 0.57)",
+      "surface": "grass, dry_grass, moss"
+    },
+    {
+      "id": 5,
+      "key": "temperate_forest",
+      "name": "Temperate Forest",
+      "mapColor": [
+        62,
+        92,
+        54
+      ],
+      "pct": 15.96,
+      "count": 16344,
+      "rule": "T >= 0.42, M >= 0.57",
+      "surface": "moss, grass, pine_duff"
+    },
+    {
+      "id": 6,
+      "key": "ash_barrens",
+      "name": "Ash Barrens",
+      "mapColor": [
+        128,
+        120,
+        112
+      ],
+      "pct": 5.57,
+      "count": 5701,
+      "rule": "(M < 0.46, T >= 0.46, er < 0.46) | M < 0.38",
+      "surface": "ash, char, gravel, rust"
+    },
+    {
+      "id": 7,
+      "key": "badlands_scrub",
+      "name": "Badlands Canyonlands",
+      "mapColor": [
+        162,
+        108,
+        78
+      ],
+      "pct": 10.07,
+      "count": 10311,
+      "rule": "M < 0.46, T >= 0.46, er >= 0.46",
+      "surface": "sandstone, clay, limestone, rust"
+    },
+    {
+      "id": 8,
+      "key": "highland_moor",
+      "name": "Highland Moor",
+      "mapColor": [
+        104,
+        92,
+        86
+      ],
+      "pct": 7.62,
+      "count": 7801,
+      "rule": "(T < 0.42, M >= 0.34) | (T < 0.48, h >= 155)",
+      "surface": "heather, moss, lichen_stone"
+    },
+    {
+      "id": 9,
+      "key": "boreal_taiga",
+      "name": "Boreal Taiga",
+      "mapColor": [
+        52,
+        78,
+        66
+      ],
+      "pct": 8.16,
+      "count": 8352,
+      "rule": "T < 0.42, M >= 0.48, h < 245",
+      "surface": "pine_duff, moss, shale"
+    },
+    {
+      "id": 10,
+      "key": "alpine_scree",
+      "name": "Alpine Scree",
+      "mapColor": [
+        130,
+        129,
+        126
+      ],
+      "pct": 5.82,
+      "count": 5957,
+      "rule": "(h >= 150, T < 0.26) | (h >= 245, M < 0.52)",
+      "surface": "granite, shale, lichen_stone, gravel"
+    },
+    {
+      "id": 11,
+      "key": "snow_peaks",
+      "name": "Snow Peaks",
+      "mapColor": [
+        212,
+        218,
+        226
+      ],
+      "pct": 4.82,
+      "count": 4934,
+      "rule": "(h >= 190, T < 0.16) | (h >= 300, T < 0.28)",
+      "surface": "snow, ice, granite, shale"
+    }
+  ],
+  "biomeAnchors": {
+    "coastal_beach": {
+      "biomeId": 1,
+      "name": "Coastal Beach",
+      "vx": -1324,
+      "vz": 925,
+      "xM": -132.4,
+      "zM": 92.5,
+      "h": 79,
+      "elevM": 0.3,
+      "effTemp": 0.64,
+      "moist": 0.51,
+      "erosion": 0.43
+    },
+    "deep_water": {
+      "biomeId": 0,
+      "name": "Submerged Basin",
+      "vx": 412,
+      "vz": 3591,
+      "xM": 41.2,
+      "zM": 359.1,
+      "h": 52,
+      "elevM": -2.4,
+      "effTemp": 0.52,
+      "moist": 0.65,
+      "erosion": 0.49,
+      "lookYaw": -3.142
+    },
+    "temperate_forest": {
+      "biomeId": 5,
+      "name": "Temperate Forest",
+      "vx": -2130,
+      "vz": -253,
+      "xM": -213,
+      "zM": -25.3,
+      "h": 125,
+      "elevM": 4.9,
+      "effTemp": 0.6,
+      "moist": 0.76,
+      "erosion": 0.71
+    },
+    "meadow_plains": {
+      "biomeId": 4,
+      "name": "Overgrown Meadow",
+      "vx": 9154,
+      "vz": 2785,
+      "xM": 915.4,
+      "zM": 278.5,
+      "h": 146,
+      "elevM": 7,
+      "effTemp": 0.59,
+      "moist": 0.53,
+      "erosion": 0.65
+    },
+    "boreal_taiga": {
+      "biomeId": 9,
+      "name": "Boreal Taiga",
+      "vx": -2812,
+      "vz": 2847,
+      "xM": -281.2,
+      "zM": 284.7,
+      "h": 206,
+      "elevM": 13,
+      "effTemp": 0.33,
+      "moist": 0.68,
+      "erosion": 0.38
+    },
+    "river_channel": {
+      "biomeId": 3,
+      "name": "River & Riparian Bank",
+      "vx": 1094,
+      "vz": -7383,
+      "xM": 109.4,
+      "zM": -738.3,
+      "h": 74,
+      "elevM": -0.2,
+      "effTemp": 0.72,
+      "moist": 0.63,
+      "erosion": 0.47,
+      "lookYaw": 2.356
+    },
+    "alpine_scree": {
+      "biomeId": 10,
+      "name": "Alpine Scree",
+      "vx": 5496,
+      "vz": 9915,
+      "xM": 549.6,
+      "zM": 991.5,
+      "h": 180,
+      "elevM": 10.4,
+      "effTemp": 0.41,
+      "moist": 0.19,
+      "erosion": 0.56
+    },
+    "snow_peaks": {
+      "biomeId": 11,
+      "name": "Snow Peaks",
+      "vx": 350,
+      "vz": 6815,
+      "xM": 35,
+      "zM": 681.5,
+      "h": 446,
+      "elevM": 37,
+      "effTemp": 0,
+      "moist": 0.6,
+      "erosion": 0.44
+    },
+    "highland_moor": {
+      "biomeId": 8,
+      "name": "Highland Moor",
+      "vx": 164,
+      "vz": 8675,
+      "xM": 16.4,
+      "zM": 867.5,
+      "h": 173,
+      "elevM": 9.7,
+      "effTemp": 0.39,
+      "moist": 0.43,
+      "erosion": 0.57
+    },
+    "ash_barrens": {
+      "biomeId": 6,
+      "name": "Ash Barrens",
+      "vx": -3928,
+      "vz": 9915,
+      "xM": -392.8,
+      "zM": 991.5,
+      "h": 139,
+      "elevM": 6.3,
+      "effTemp": 0.59,
+      "moist": 0.35,
+      "erosion": 0.29
+    },
+    "marsh_wetland": {
+      "biomeId": 2,
+      "name": "Saltmarsh Wetland",
+      "vx": -952,
+      "vz": 4707,
+      "xM": -95.2,
+      "zM": 470.7,
+      "h": 82,
+      "elevM": 0.6,
+      "effTemp": 0.59,
+      "moist": 0.7,
+      "erosion": 0.32
+    },
+    "badlands_scrub": {
+      "biomeId": 7,
+      "name": "Badlands Canyonlands",
+      "vx": 7480,
+      "vz": 8675,
+      "xM": 748,
+      "zM": 867.5,
+      "h": 198,
+      "elevM": 12.2,
+      "effTemp": 0.48,
+      "moist": 0.34,
+      "erosion": 0.62
+    }
+  },
+  "bridgeAnchor": {
+    "vx": 8310,
+    "vz": 1323,
+    "xM": 831,
+    "zM": 132.3,
+    "pxX": 273,
+    "pxZ": 161,
+    "h": 63,
+    "elevM": -1.3
+  },
+  "multiStats": {
+    "1": {
+      "biomesPresent": 12,
+      "totalBiomes": 12
+    },
+    "42": {
+      "biomesPresent": 12,
+      "totalBiomes": 12
+    },
+    "1337": {
+      "biomesPresent": 12,
+      "totalBiomes": 12
+    },
+    "9001": {
+      "biomesPresent": 12,
+      "totalBiomes": 12
+    }
+  },
+  "palette": [
+    {
+      "id": 0,
+      "name": "air",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "name": "grass",
+      "rgb": [
+        90,
+        102,
+        62
+      ]
+    },
+    {
+      "id": 2,
+      "name": "dirt",
+      "rgb": [
+        104,
+        84,
+        62
+      ]
+    },
+    {
+      "id": 3,
+      "name": "stone",
+      "rgb": [
+        120,
+        119,
+        115
+      ]
+    },
+    {
+      "id": 4,
+      "name": "concrete",
+      "rgb": [
+        136,
+        134,
+        128
+      ]
+    },
+    {
+      "id": 5,
+      "name": "brick",
+      "rgb": [
+        100,
+        74,
+        68
+      ]
+    },
+    {
+      "id": 6,
+      "name": "rubble",
+      "rgb": [
+        116,
+        108,
+        99
+      ]
+    },
+    {
+      "id": 7,
+      "name": "wood",
+      "rgb": [
+        110,
+        84,
+        56
+      ]
+    },
+    {
+      "id": 8,
+      "name": "asphalt",
+      "rgb": [
+        66,
+        67,
+        71
+      ]
+    },
+    {
+      "id": 9,
+      "name": "sand",
+      "rgb": [
+        162,
+        146,
+        118
+      ]
+    },
+    {
+      "id": 10,
+      "name": "dry_grass",
+      "rgb": [
+        124,
+        112,
+        78
+      ]
+    },
+    {
+      "id": 11,
+      "name": "moss",
+      "rgb": [
+        66,
+        82,
+        50
+      ]
+    },
+    {
+      "id": 12,
+      "name": "mud",
+      "rgb": [
+        66,
+        56,
+        46
+      ]
+    },
+    {
+      "id": 13,
+      "name": "gravel",
+      "rgb": [
+        124,
+        119,
+        111
+      ]
+    },
+    {
+      "id": 14,
+      "name": "silt",
+      "rgb": [
+        82,
+        88,
+        82
+      ]
+    },
+    {
+      "id": 15,
+      "name": "wet_sand",
+      "rgb": [
+        132,
+        118,
+        98
+      ]
+    },
+    {
+      "id": 16,
+      "name": "clay",
+      "rgb": [
+        136,
+        108,
+        86
+      ]
+    },
+    {
+      "id": 17,
+      "name": "sandstone",
+      "rgb": [
+        146,
+        126,
+        100
+      ]
+    },
+    {
+      "id": 18,
+      "name": "shale",
+      "rgb": [
+        110,
+        113,
+        117
+      ]
+    },
+    {
+      "id": 19,
+      "name": "granite",
+      "rgb": [
+        128,
+        127,
+        123
+      ]
+    },
+    {
+      "id": 20,
+      "name": "basalt",
+      "rgb": [
+        92,
+        93,
+        98
+      ]
+    },
+    {
+      "id": 21,
+      "name": "ash",
+      "rgb": [
+        118,
+        114,
+        108
+      ]
+    },
+    {
+      "id": 22,
+      "name": "char",
+      "rgb": [
+        70,
+        66,
+        62
+      ]
+    },
+    {
+      "id": 23,
+      "name": "heather",
+      "rgb": [
+        92,
+        82,
+        74
+      ]
+    },
+    {
+      "id": 24,
+      "name": "pine_duff",
+      "rgb": [
+        80,
+        68,
+        52
+      ]
+    },
+    {
+      "id": 25,
+      "name": "snow",
+      "rgb": [
+        208,
+        214,
+        220
+      ]
+    },
+    {
+      "id": 26,
+      "name": "ice",
+      "rgb": [
+        168,
+        180,
+        192
+      ]
+    },
+    {
+      "id": 27,
+      "name": "lichen_stone",
+      "rgb": [
+        108,
+        112,
+        98
+      ]
+    },
+    {
+      "id": 28,
+      "name": "road_line",
+      "rgb": [
+        162,
+        134,
+        72
+      ]
+    },
+    {
+      "id": 29,
+      "name": "rust",
+      "rgb": [
+        120,
+        88,
+        66
+      ]
+    },
+    {
+      "id": 30,
+      "name": "bark",
+      "rgb": [
+        78,
+        60,
+        44
+      ]
+    },
+    {
+      "id": 31,
+      "name": "foliage",
+      "rgb": [
+        74,
+        92,
+        54
+      ]
+    },
+    {
+      "id": 32,
+      "name": "dead_wood",
+      "rgb": [
+        98,
+        88,
+        76
+      ]
+    },
+    {
+      "id": 33,
+      "name": "autumn_leaf",
+      "rgb": [
+        100,
+        84,
+        52
+      ]
+    },
+    {
+      "id": 34,
+      "name": "dark_foliage",
+      "rgb": [
+        48,
+        66,
+        46
+      ]
+    },
+    {
+      "id": 35,
+      "name": "limestone",
+      "rgb": [
+        136,
+        124,
+        108
+      ]
+    },
+    {
+      "id": 36,
+      "name": "reed_grass",
+      "rgb": [
+        96,
+        104,
+        62
+      ]
+    }
+  ]
+}

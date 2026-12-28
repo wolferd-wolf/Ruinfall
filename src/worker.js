@@ -6,5 +6,5 @@ self.onmessage = ({ data: j }) => {
   world.loadEdits(j.edits);
   const t = fillTile(world, j.L, j.tx, j.tz);
   const m = mesh(t);
-  self.postMessage({ id: j.id, y0: t.y0, ...m }, [m.positions.buffer, m.normals.buffer, m.colors.buffer, m.indices.buffer]);
+  self.postMessage({ id: j.id, y0: t.y0, ...m }, [m.positions.buffer, m.normals.buffer, m.colors.buffer, m.ao.buffer, m.indices.buffer]);
 };

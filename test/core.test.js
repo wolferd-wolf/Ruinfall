@@ -39,7 +39,7 @@ test('carving removes a sphere and reports the tiles to rebuild', () => {
 });
 
 test('tile data includes edits made to the world', () => {
-  const w = new World(1), h = w.height(40, 40);
+  const w = new World(1), h = w.height(48, 48);
   const before = fillTile(w, 0, 1, 1);
   w.carve(48, h - 2, 48, 5);
   const after = fillTile(w, 0, 1, 1);
